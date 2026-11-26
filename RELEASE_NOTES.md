@@ -8,7 +8,7 @@ Version v1.5.4 — November 14, 2026
 
 ## Signed Windows builds
 
-The Windows installer and app are now code signed, with Michael Stephens as the publisher. Windows should stop warning that the app comes from an unknown publisher.
+The Windows installer and app are now code signed. Windows should stop warning that the app comes from an unknown publisher.
 
 Version v1.5.3 — November 2, 2026
 

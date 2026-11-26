@@ -56,7 +56,7 @@ npm run build:github
 ### Windows signing
 Tagged releases (`.github/workflows/release.yml`) sign the Windows installer with
 **Azure Artifact Signing** (`build.win.azureSignOptions` in `package.json`): account
-`darkharasho-signing`, profile `public-trust`, publisher `Michael Stephens`.
+`darkharasho-signing`, profile `public-trust`.
 electron-builder reads `AZURE_TENANT_ID`, `AZURE_CLIENT_ID` and `AZURE_CLIENT_SECRET`
 from the repo secrets, and the workflow fails if the installer's Authenticode signature
 isn't valid. To set the secrets (the client secret comes from 1Password and expires
